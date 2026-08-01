@@ -304,8 +304,11 @@ export function posterReducer(
       };
 
     case "ADD_MARKER":
+      // Force the overlay visible so a freshly dropped marker never lands
+      // silently hidden behind an off "Overlay layer" toggle.
       return {
         ...state,
+        form: { ...state.form, showMarkers: true },
         markers: [...state.markers, action.marker],
       };
 
@@ -432,8 +435,10 @@ export function posterReducer(
     }
 
     case "ADD_ROUTE":
+      // Same as ADD_MARKER: a new route must be immediately visible.
       return {
         ...state,
+        form: { ...state.form, showRoutes: true },
         routes: [...state.routes, action.route],
       };
 
