@@ -57,6 +57,18 @@ export default function TypographySection({
             <span className="theme-switch-track" aria-hidden="true" />
           </span>
         </label>
+        <label className="toggle-field">
+          <span>Credits</span>
+          <span className="theme-switch">
+            <input
+              type="checkbox"
+              name="includeCredits"
+              checked={Boolean(form.includeCredits)}
+              onChange={onChange}
+            />
+            <span className="theme-switch-track" aria-hidden="true" />
+          </span>
+        </label>
 
         <div className="field-grid keep-two-mobile">
           <label>
