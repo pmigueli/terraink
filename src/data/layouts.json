@@ -6,6 +6,16 @@
       "name": "Print",
       "layouts": [
         {
+          "id": "print_a2_portrait",
+          "name": "A2 Portrait",
+          "description": "ISO A2 portrait format.",
+          "width": 42,
+          "height": 59.4,
+          "unit": "cm",
+          "posterWidthCm": 42,
+          "posterHeightCm": 59.4
+        },
+        {
           "id": "print_a3_portrait",
           "name": "A3 Portrait",
           "description": "ISO A3 portrait format.",
@@ -44,6 +54,62 @@
           "unit": "cm",
           "posterWidthCm": 21.6,
           "posterHeightCm": 27.9
+        }
+      ]
+    },
+    {
+      "id": "wall_poster",
+      "name": "Wall Poster",
+      "layouts": [
+        {
+          "id": "poster_30x40",
+          "name": "Poster 30 x 40 cm",
+          "description": "Small wall art; fits the most common 30 x 40 frames.",
+          "width": 30,
+          "height": 40,
+          "unit": "cm",
+          "posterWidthCm": 30,
+          "posterHeightCm": 40
+        },
+        {
+          "id": "poster_40x50",
+          "name": "Poster 40 x 50 cm",
+          "description": "Mid-size wall poster; standard 40 x 50 frame format.",
+          "width": 40,
+          "height": 50,
+          "unit": "cm",
+          "posterWidthCm": 40,
+          "posterHeightCm": 50
+        },
+        {
+          "id": "poster_50x70",
+          "name": "Poster 50 x 70 cm",
+          "description": "The classic map poster size; most common large frame.",
+          "width": 50,
+          "height": 70,
+          "unit": "cm",
+          "posterWidthCm": 50,
+          "posterHeightCm": 70
+        },
+        {
+          "id": "poster_24x36in",
+          "name": "Poster 24 x 36 in",
+          "description": "US standard large poster (61 x 91.5 cm).",
+          "width": 61,
+          "height": 91.5,
+          "unit": "cm",
+          "posterWidthCm": 61,
+          "posterHeightCm": 91.5
+        },
+        {
+          "id": "poster_70x100",
+          "name": "Poster 70 x 100 cm",
+          "description": "Large statement piece for living room or bedroom walls.",
+          "width": 70,
+          "height": 100,
+          "unit": "cm",
+          "posterWidthCm": 70,
+          "posterHeightCm": 100
         }
       ]
     },
