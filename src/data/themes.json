@@ -467,6 +467,162 @@
           "minor_low": "#CCCCDA"
         }
       }
+    },
+    "amethyst": {
+      "name": "Amethyst",
+      "description": "Deep aubergine night with luminous lilac roads - regal and moody.",
+      "ui": {
+        "bg": "#14091F",
+        "text": "#E6D5F7"
+      },
+      "map": {
+        "land": "#14091F",
+        "landcover": "#1C0F2B",
+        "water": "#0D0617",
+        "waterway": "#0D0617",
+        "parks": "#231338",
+        "buildings": "#7A5CA6",
+        "aeroway": "#231338",
+        "rail": "#e6d5f7",
+        "roads": {
+          "major": "#B388E8",
+          "path": "#2E2145",
+          "outline": "#231539",
+          "minor_high": "#8A5FC0",
+          "minor_mid": "#4B3260",
+          "minor_low": "#372554"
+        }
+      }
+    },
+    "art_deco": {
+      "name": "Art Deco",
+      "description": "Dark teal lacquer with brass road inlays - 1920s luxury poster feel.",
+      "ui": {
+        "bg": "#0B2B2E",
+        "text": "#E8C87D"
+      },
+      "map": {
+        "land": "#0B2B2E",
+        "landcover": "#0F3538",
+        "water": "#071E21",
+        "waterway": "#071E21",
+        "parks": "#124042",
+        "buildings": "#9C7F4A",
+        "aeroway": "#124042",
+        "rail": "#e8c87d",
+        "roads": {
+          "major": "#D4AF5E",
+          "path": "#2A3B39",
+          "outline": "#174449",
+          "minor_high": "#A8853F",
+          "minor_mid": "#4E5442",
+          "minor_low": "#32423E"
+        }
+      }
+    },
+    "sakura": {
+      "name": "Sakura",
+      "description": "Warm white with cherry-blossom pink roads and soft grey-blue water.",
+      "ui": {
+        "bg": "#FBF3F0",
+        "text": "#A34D5E"
+      },
+      "map": {
+        "land": "#FBF3F0",
+        "landcover": "#F6EAE5",
+        "water": "#CADEE2",
+        "waterway": "#CADEE2",
+        "parks": "#F1E0DB",
+        "buildings": "#EBB7BC",
+        "aeroway": "#F1E0DB",
+        "rail": "#a34d5e",
+        "roads": {
+          "major": "#D96C7F",
+          "path": "#F0CACF",
+          "outline": "#F7E7E3",
+          "minor_high": "#E08B9A",
+          "minor_mid": "#ECB4BC",
+          "minor_low": "#F0CACF"
+        }
+      }
+    },
+    "glacier": {
+      "name": "Glacier",
+      "description": "Nordic ice palette - pale frost base with steel-blue road lines.",
+      "ui": {
+        "bg": "#F2F6F9",
+        "text": "#34506B"
+      },
+      "map": {
+        "land": "#F2F6F9",
+        "landcover": "#EAF1F5",
+        "water": "#BFD6E4",
+        "waterway": "#BFD6E4",
+        "parks": "#E2ECF2",
+        "buildings": "#B7C9D9",
+        "aeroway": "#E2ECF2",
+        "rail": "#34506b",
+        "roads": {
+          "major": "#4C7699",
+          "path": "#C0D2DF",
+          "outline": "#EAF1F6",
+          "minor_high": "#6C90AC",
+          "minor_mid": "#9FB8CB",
+          "minor_low": "#C0D2DF"
+        }
+      }
+    },
+    "slate_coral": {
+      "name": "Slate Coral",
+      "description": "Neutral graphite city with a single vivid coral artery accent.",
+      "ui": {
+        "bg": "#F4F4F5",
+        "text": "#2E3238"
+      },
+      "map": {
+        "land": "#F4F4F5",
+        "landcover": "#EDEEEF",
+        "water": "#D3DCE2",
+        "waterway": "#D3DCE2",
+        "parks": "#E8EAEB",
+        "buildings": "#D8DDE2",
+        "aeroway": "#E8EAEB",
+        "rail": "#2e3238",
+        "roads": {
+          "major": "#E8604C",
+          "path": "#C3CAD1",
+          "outline": "#ECEDEE",
+          "minor_high": "#55606C",
+          "minor_mid": "#98A2AC",
+          "minor_low": "#C3CAD1"
+        }
+      }
+    },
+    "aurora": {
+      "name": "Aurora",
+      "description": "Arctic night sky with glowing aurora-green roads over deep blue.",
+      "ui": {
+        "bg": "#071420",
+        "text": "#A8F0D4"
+      },
+      "map": {
+        "land": "#071420",
+        "landcover": "#0A1B2A",
+        "water": "#040D16",
+        "waterway": "#040D16",
+        "parks": "#0D2233",
+        "buildings": "#3F7A6B",
+        "aeroway": "#0D2233",
+        "rail": "#a8f0d4",
+        "roads": {
+          "major": "#52E0A8",
+          "path": "#103038",
+          "outline": "#0E2A33",
+          "minor_high": "#2FA97D",
+          "minor_mid": "#1C5D4C",
+          "minor_low": "#123D36"
+        }
+      }
     }
   }
 }
